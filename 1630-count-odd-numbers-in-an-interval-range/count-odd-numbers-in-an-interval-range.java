@@ -1,9 +1,13 @@
 class Solution {
     public int countOdds(int low, int high) {
-        int n=high-low+1;
-        if(low%2!=0 && high %2!=0){
-            return n/2+1;
+       int count = 0;
+        if (low % 2 == 0) {
+            low++;
         }
-        return n/2;
+        while (low <= high) {
+            count++;
+            low = low + 2;
+        }
+     return count;
     }
 }
